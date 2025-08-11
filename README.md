@@ -1,0 +1,2 @@
+# symbiotic-intelligence-prototype2
+Collaborative intelligence platformCollaborative intelligence platform
